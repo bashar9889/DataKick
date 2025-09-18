@@ -1,0 +1,38 @@
+header {
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  header a {
+    text-decoration: none;
+    color: white;
+    padding: 20px;
+  }
+
+.Title {
+    color: white;
+    user-select: none;
+  }
+
+  body{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: 100% 100%;
+    background-image: url(background.webp);
+  }
+
+  .row{
+    background-color: white;
+    border-radius: 25px;
+    border: 2px solid black;
+    padding: 20px;
+    padding-bottom: 50px;
+  }
